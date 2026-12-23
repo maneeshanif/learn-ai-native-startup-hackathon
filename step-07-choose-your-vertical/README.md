@@ -4,6 +4,8 @@ The Idea stage starts with a choice most founders make too fast: what, exactly, 
 
 > 🚀 **For your venture:** "AI for accounting" is an industry. "Keeping the books for independent retailers with one to three shops, and closing them by the fifth working day of each month" is a body of work you can test, price and deliver. Ledger Desk starts there.
 
+> 🎓 **In a class?** This step is part of **class 5 of 31**, with step 8. Open the [class 5 workspace](../docs/classes/class-05.md) for the day's plan and prompts. In class: instructions 1 to 5. At home: instructions 6 to 8, the practice questions and `NOTES.md`. Studying on your own? Follow the step as written and submit once at the end ([semester edition](../docs/semester-edition.md)).
+
 **Time:** about 5 hours.
 
 ## Learn first
@@ -15,6 +17,8 @@ The Idea stage starts with a choice most founders make too fast: what, exactly, 
 ## Why this step matters
 
 Every later step is aimed at the vertical you choose here: your interviews, your price, your worker's tools, your moat. A vertical that is too broad gives you interviews that don't agree and a product that fits nobody. One that fails a test you didn't check (no budget holder, no data, no expert) fails months later, after you have built. Checking eight things now is cheap.
+
+This choice is where [outcome as a service](https://agentfactory.panaversity.org/from-skills-to-income/sell-the-work-not-the-software/#outcome-as-a-service-the-theme-of-this-book) starts. Customers, as Shawn Kanungo put it in a December 2026 keynote, want to pay for "outcomes," and the people "that have deep vertical context around what your clients actually do will be more valuable." Narrow, deep knowledge of one body of work is what lets you define the outcome, price it and check it.
 
 ## The trap to avoid
 
@@ -41,7 +45,7 @@ Choosing the idea you are most excited about instead of the one the evidence sup
    5. You can reach at least twenty buyers in a month.
    6. A person can check the output, so the work can be reviewed and signed.
    7. You can get the data the work needs, with the rights to use it.
-   8. A committed domain expert is on the team (required: a 0 here stops the vertical).
+   8. A committed domain expert is on the team, or, if you can't find one yet, you use AI as the expert with its rules verified against primary sources and a named route to a qualified person's signature before customers rely on the work ([how](../docs/one-person-unicorn.md#no-human-expert-yet-interview-ai-as-your-domain-expert)); score that a 1 (required: a 0 here stops the vertical).
 3. **The beachhead**: the narrowest first group, and why you can reach and win it.
 4. **Work or software**: sell finished work (a service, priced per result, done by AI Workers with your expert reviewing), or sell software (a tool the customer runs). The reasons, and what would change your mind.
 5. **Claude's case against**, and your answer to its strongest objection.
@@ -71,11 +75,11 @@ And `venture/CLAUDE.md`, rewritten for the company: the vertical, the beachhead,
 - [Step 6](../step-06-measure-an-ai-worker/), or a pass on all seven toolkit tests in [Step 00](../step-00-readiness-check/)
 - The required reading above, done before you start
 
-## Build it with Claude Code or Codex
+## Build it with Claude Code (or Codex)
 
 > 🧭 **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Write your "Done when" sentence in `NOTES.md` before the first prompt.
 
-> 🦄 **One human and AI: the three roles Claude Code or Codex plays in this step.** As your **co-founder**, it argues against your favourite vertical. As your **developer**, it has no code to write yet. As your **domain expert**, it explains how the work is done, priced and regulated in each vertical you consider. Its domain knowledge is a draft, not evidence: a qualified professional checks anything a customer relies on.
+> 🦄 **One human and AI: the three roles Claude Code (or Codex) plays in this step.** As your **co-founder**, it argues against your favourite vertical. As your **developer**, it has no code to write yet. As your **domain expert**, it explains how the work is done, priced and regulated in each vertical you consider. Its domain knowledge is a draft, not evidence: a qualified professional checks anything a customer relies on.
 
 **1. Start a new session for this step.** Open your local `learn-ai-native-startup` folder in Claude Code (the **Code** tab of Claude Desktop) or in Codex (the Codex app), start a new session for step 7, and write your "Done when" sentence at the top of `step-07-choose-your-vertical/NOTES.md`.
 
@@ -83,7 +87,13 @@ And `venture/CLAUDE.md`, rewritten for the company: the vertical, the beachhead,
 You are my co-founder for this step. Read AGENTS.md, step-07-choose-your-vertical/README.md, venture/CLAUDE.md and my NOTES.md from the previous step. Tell me in a few lines what this step asks of me and of you, what you need from me first, and which commands you will need my permission to run. Don't change any files yet.
 ```
 
-**2. Name the work.**
+**2. Name the work.** Before you paste the prompt, write your own answers to these three questions in `NOTES.md`:
+
+- What can I build with AI that was impossible for me two years ago?
+- What work that once needed a large team could one or two people and their AI agents now do, for customers in any country?
+- Who could my first ten paying customers be, and how would I reach them?
+
+Your answers are ideas, not proof that anyone will pay. The eight tests in instruction 4 check them.
 
 ```text
 I want to build [your idea, or Ledger Desk]. Ask me questions, one at a time, until we can write the body of work in one sentence: what is done, for whom, how often, and what the buyer gets at the end. Push back if my answer is an industry rather than a body of work. Don't write any file yet.
@@ -113,7 +123,7 @@ Help me pick a beachhead: list three candidate groups within this vertical, and 
 Rewrite venture/CLAUDE.md as my company's instructions: the vertical, the beachhead, the business model, the rules every session follows (from step 1), and where decisions, evidence and code live. Keep it under 60 lines. Add today's decisions to venture/docs/decision-log.md.
 ```
 
-**7. Talk it through with your co-founder.** Argue against your own shortlist. Claude Code or Codex is your co-founder: it asks, challenges and proposes, and you decide.
+**7. Talk it through with your co-founder.** Argue against your own shortlist. Claude Code (or Codex) is your co-founder: it asks, challenges and proposes, and you decide.
 
 ```text
 Be a sceptical co-founder. For each vertical on my shortlist, make the strongest case against it, then ask me the one question whose answer would change my choice. Tell me which of the eight tests my favourite is weakest on, and don't let me pick what I like over what the evidence favours. Ask one question at a time, say plainly when you disagree, and don't change any files unless I ask you to. Record any decision we make in venture/docs/decision-log.md.
@@ -124,11 +134,11 @@ Be a sceptical co-founder. For each vertical on my shortlist, make the strongest
 ## Testing targets
 
 - Every score in the eight tests has evidence or a named open question
-- Test 8 (a committed expert) is scored with the expert's agreement
+- Test 8 (a committed expert) is scored with the expert's agreement, or scored 1 with the AI-expert route and the named route to a signature written down
 
 ## Practice questions
 
-> 📝 **Practice in the PCSF-F style.** Eleven questions written like the exam's: most are short scenarios about another startup at a moment of decision, and some show an exhibit, ask for a calculation or ask for the right order. Each says how many answers to choose. Answer on your own, without AI, in under two minutes each, then check all eleven against the answers at the end. They were written for this academy, not taken from the exam, and they aren't graded. Record your score and the domains of your misses in `NOTES.md` ([step 52](../step-52-know-the-exam/) brings the scores together), and for every miss re-read the section the answer names. The [PCSF-F exam guide](../docs/pcsf-f-exam-guide.md) explains the domains.
+> 📝 **Practice in the PCSF-F style.** Eleven questions written like the exam's: most are short scenarios about another startup at a moment of decision, and some show an exhibit, ask for a calculation or ask for the right order. Each says how many answers to choose. Answer each on your own first, in under two minutes, before you see its answer: on your own with the answers at the end, or with the practice-questions skill. They were written for this academy, not taken from the exam, and they aren't graded. Record your score and the domains of your misses in `NOTES.md` ([step 52](../step-52-know-the-exam/) brings the scores together), and for every miss re-read the section the answer names. The [PCSF-F exam guide](../docs/pcsf-f-exam-guide.md) explains the domains. You can also answer them with the [practice-questions skill](../docs/practice-questions.md): ask it for `practice questions for step 7` and it shows one question at a time, waits for your answer, then marks it from the key and explains it, gives you the `Practice:` and `Missed:` lines for `NOTES.md`, and offers the book's own quiz questions for this step. In a class, practice questions are home work.
 
 **1.** A founder says their startup will be "AI for healthcare". Which rewrite turns it into a vertical in the academy's sense? *Choose one.*
 

@@ -26,14 +26,23 @@ I chose not to add the rule that blocks git commit and git push, because I use t
 
 Brief: built from my portfolio and my answers. Weakest part: three readers at once (accountant, shop owners, graders).
 
-Round 1: clear 8.5, specific 7, honest 9 (Claude Code's grades). Missing: what my shop talks and bookkeeping really were.
-Round 2: clear 8.5, specific 8, honest 9.5, after naming medical store owners and saying I studied bookkeeping. Still missing: how many owners and what I learned from them.
+Round 1: 8.2/10 (average of the three): clear 8.5, specific 7, honest 9 (Claude Code's grades). Missing: what my shop talks and bookkeeping really were.
+Round 2: 8.7/10: clear 8.5, specific 8, honest 9.5, after naming medical store owners and saying I studied bookkeeping. Still missing: how many owners and what I learned from them.
 Second AI: not done.
 
 ## Practice
 
-(to fill in)
+Practice: 11 of 11 (1 B, 2 D, 3 A, 4 C D, 5 A, 6 B, 7 C, 8 B, 9 C, 10 D, 11 A)
+Missed: none
+
+## What I would do differently
+
+(Drafted by Claude Code at my request.) Ask medical store owners to show me their last stock problem, ask which billing software they use, and write the bio brief myself before asking the AI to write.
 
 ## Reflection
 
-(to fill in)
+(Drafted by Claude Code at my request, from our session. I will change anything that is not true for me.)
+
+- What I learned: read the diff before committing, give an agent only the access it needs, and write a brief with outcome, context, format and constraints.
+- What was hard, and how I got past it: the medical store problem I heard about is stock, not bookkeeping. I kept Ledger Desk first and set a clear test for switching.
+- What I will learn next on my own: how AI workers work (step 2), and what medical store billing software already does.

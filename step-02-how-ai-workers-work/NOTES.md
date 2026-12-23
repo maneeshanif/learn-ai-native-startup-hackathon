@@ -26,6 +26,10 @@ Drafted by Claude Code because I asked; not yet rewritten in my own words.
 - **MCP server:** a standard way to offer my tools to AI apps such as Claude or ChatGPT.
 - **AI Worker:** a loop made dependable, with a job, tools, memory, limits, a person who checks it and a known cost per result.
 
+## Spending limit
+
+I confirmed that my Claude Console workspace has a spending limit. The key is only in a git-ignored `.env`.
+
 ## Co-founder talk (my answers to five questions)
 
 1. My code runs the tool and sends the result back to Haiku.

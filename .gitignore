@@ -8,3 +8,6 @@ dist/
 !.env.example
 !.dev.vars.example
 .DS_Store
+
+# Local editor settings and private notes
+.vscode/

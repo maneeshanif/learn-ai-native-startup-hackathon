@@ -55,3 +55,8 @@ test("case 10: only one of two has the bank line's reference, matched", () => {
   const line = { ...bank, reference: "INV-7" };
   expect(match(line, [entry("A"), entry("B", { reference: "INV-7" })])).toEqual({ status: "matched", entryIds: ["B"] });
 });
+
+test("case 11: same amount and date but a different reference, ask", () => {
+  const line = { ...bank, reference: "INV-7" };
+  expect(match(line, [entry("A", { reference: "INV-9" })])).toEqual(ask("A"));
+});

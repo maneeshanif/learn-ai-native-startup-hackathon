@@ -32,3 +32,4 @@ The rules in cases 2 to 7 are my answers; Claude Code typed them up. Items marke
 | 8 | No entries at all (suggested) | none |
 | 9 | 4 days apart and no reference (suggested) | none |
 | 10 | Two same amounts, but only one has the bank line's reference (suggested) | matched to that one |
+| 11 | Same amount and date, but the two reference numbers differ | ask |

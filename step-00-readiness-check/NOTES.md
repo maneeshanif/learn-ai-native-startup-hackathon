@@ -48,6 +48,13 @@ Not taken. I will learn this in step 4.
 
 Not taken. I will learn this in step 6.
 
+## Academy skills self-tests
+
+Run on 24 December 2026, after syncing the fork with the academy.
+
+- Linux (WSL): work-checker passed 51 of 51, practice-questions passed 33 of 33.
+- Windows (Python 3.11): both failed (work-checker 47 of 51; practice-questions stopped with a missing file). I will run these two skills through WSL.
+
 ## Where I start
 
 Step 1. I chose to do the Founder's Toolkit (steps 1 to 6) instead of testing out.

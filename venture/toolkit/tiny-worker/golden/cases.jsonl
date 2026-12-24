@@ -1,0 +1,20 @@
+{"id": 1, "kind": "common", "input": "METRO FLOUR SUPPLY 4,250.00 DR", "expected": "", "held_out": false}
+{"id": 2, "kind": "common", "input": "SUNRISE DAIRY BUTTER AND MILK 2,180.00 DR", "expected": "", "held_out": false}
+{"id": 3, "kind": "common", "input": "CITY SUGAR TRADERS 3,600.00 DR", "expected": "", "held_out": false}
+{"id": 4, "kind": "common", "input": "PACKWELL CAKE BOXES 1,450.00 DR", "expected": "", "held_out": true}
+{"id": 5, "kind": "common", "input": "PAPER BAG CENTRE ORDER 61 900.00 DR", "expected": "", "held_out": false}
+{"id": 6, "kind": "common", "input": "SHOP RENT DECEMBER TO LANDLORD 35,000.00 DR", "expected": "", "held_out": false}
+{"id": 7, "kind": "common", "input": "ELECTRICITY BOARD BILL 8,920.00 DR", "expected": "", "held_out": false}
+{"id": 8, "kind": "common", "input": "WATER SUPPLY CHARGES 1,100.00 DR", "expected": "", "held_out": false}
+{"id": 9, "kind": "common", "input": "FIBRE INTERNET MONTHLY 2,500.00 DR", "expected": "", "held_out": true}
+{"id": 10, "kind": "common", "input": "SALARY DEC COUNTER STAFF 22,000.00 DR", "expected": "", "held_out": false}
+{"id": 11, "kind": "common", "input": "WEEKLY WAGES BAKER HELPER 6,000.00 DR", "expected": "", "held_out": false}
+{"id": 12, "kind": "common", "input": "BANK SERVICE FEE 250.00 DR", "expected": "", "held_out": false}
+{"id": 13, "kind": "common", "input": "CARD MACHINE CHARGES 480.00 DR", "expected": "", "held_out": true}
+{"id": 14, "kind": "common", "input": "CARD SALES SETTLEMENT 18,740.00 CR", "expected": "", "held_out": false}
+{"id": 15, "kind": "common", "input": "NEW DOUGH MIXER OVENTECH 64,000.00 DR", "expected": "", "held_out": false}
+{"id": 16, "kind": "awkward", "input": "TRANSFER TO OWNER SAVINGS ACCOUNT 15,000.00 DR", "expected": "", "held_out": false}
+{"id": 17, "kind": "awkward", "input": "REFUND FROM METRO FLOUR SUPPLY 500.00 CR", "expected": "", "held_out": true}
+{"id": 18, "kind": "awkward", "input": "SUPERSTORE PURCHASE 7,315.00 DR", "expected": "", "held_out": false}
+{"id": 19, "kind": "costly", "input": "CITY SCHOOL FEE PAYMENT 12,000.00 DR", "expected": "", "held_out": false}
+{"id": 20, "kind": "costly", "input": "LOAN RECEIVED FROM FRIENDS BANK 100,000.00 CR", "expected": "", "held_out": true}

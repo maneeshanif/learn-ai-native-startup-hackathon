@@ -4,9 +4,8 @@ Made by the work-checker skill (scripts/check.py). No AI: the same files always 
 
 **Read:** `step-03-code-you-can-direct/README.md` (its Submission checklist); the files in `step-03-code-you-can-direct` and `venture/`; `venture/docs/decision-log.md`; git (tracked files, commits, tags, changes)
 
-## Exceptions to look into (2)
+## Exceptions to look into (1)
 
-- [ ] NOTES.md: its first line is `Drafted by Claude Code: `match.ts` matches a bank line to a recorded transaction`: start with `Done when: ...` (docs/notes-template.md)
 - [ ] NOTES.md: no `Practice: N of M` line: record your score and the domain of each miss (the score is not graded)
 
 ## What the code checked
@@ -22,7 +21,7 @@ Made by the work-checker skill (scripts/check.py). No AI: the same files always 
 
 | Check | Result |
 | --- | --- |
-| NOTES.md starts with your "Done when" sentence | **no**: its first line is `Drafted by Claude Code: `match.ts` matches a bank line to a recorded transaction`: start with `Done when: ...` (docs/notes-template.md) |
+| NOTES.md starts with your "Done when" sentence | yes |
 | Your Gilsdorf grades (out of 10) are recorded | yes |
 | A practice record (`Practice: 8 of 11 (...)`) | **no**: no `Practice: N of M` line: record your score and the domain of each miss (the score is not graded) |
 | Reflection: what you learned | yes |
@@ -69,5 +68,11 @@ Made by the work-checker skill (scripts/check.py). No AI: the same files always 
 | --- | --- |
 | No Mock A or Mock B question copied into a file you wrote | yes |
 
+**Saved checker reports**
 
-Seal (lets `stepcheck` confirm this report is unedited): 52295b6049f1b8be
+| Check | Result |
+| --- | --- |
+| `step-03-code-you-can-direct/step-check.md` is unedited | yes |
+
+
+Seal (lets `stepcheck` confirm this report is unedited): a4f59d4321243c02

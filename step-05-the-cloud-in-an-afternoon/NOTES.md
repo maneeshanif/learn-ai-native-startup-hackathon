@@ -1,0 +1,17 @@
+# Step 5 notes: the cloud in an afternoon
+
+Done when: a billing notification is set before any deploy, a Worker with a Durable Object counter is deployed, tests prove one made-up shop cannot read another's rows, and every resource is then deleted and listed in `CLEANUP.md`.
+
+(Drafted by Claude Code.)
+
+## Before any deploy (2026-12-25)
+
+- Cloudflare: Workers Free plan, no payment card on file. A "Billing budget alert" of USD 1 by email was saved and shows Enabled. It warns only; it does not stop spending. Claude Code made it in the dashboard with my approval.
+- Neon: Free plan. Per project: 1 GB storage, 100 compute hours, 10 branches, autoscaling to 2 CU.
+
+## What I did so far
+
+- Claude Code built the Worker in `venture/toolkit/cloud-afternoon/` (tests first: 4 failed, then 4 passed locally).
+- npm refused the `cf init` template's versions, so the project uses `legacy-peer-deps` (in `.npmrc`).
+- Claude Code created the Neon project `toolkit-cloud-afternoon` and ran `migrations/001-notes.sql` there (without its comment lines).
+- The `cf` sign-in was granted 480 permissions, including creating API tokens. To do: sign out with `cf auth logout` when the step is finished.

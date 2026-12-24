@@ -28,3 +28,10 @@ Done when: a billing notification is set before any deploy, a Worker with a Dura
 - Claude Code deployed `ledger-desk-toolkit` with my approval. `/hello`, `/count/<shop>` and `/rows` answered (`cloud.png`).
 - For about a minute after the first deploy, `/hello` and `/rows` returned error 1042, then worked.
 - While row-level security was off, the write test added one made-up row, "should fail", for shop B. It goes when the Neon project is deleted.
+
+## Co-founder talk
+
+- How the database keeps shops apart, in my words: "the database checks which shop is asking and shows only its rows". Claude Code's correction: the database does not check who is asking; it trusts the shop name the Worker sets for that request.
+- Where the shop name must come from: "from the signed in user".
+- My decision: "shared tables, because it is cheap and easy to update" (in the decision log).
+- Cost: nothing for this step. At 10 small shops the free plans would probably do; at 1,000 expect paid plans. Claude Code's estimate, not load-tested.

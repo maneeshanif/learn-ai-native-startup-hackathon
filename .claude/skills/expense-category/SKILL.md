@@ -1,0 +1,30 @@
+---
+name: expense-category
+description: Use when a business payment needs a bookkeeping category such as stock, rent, salary or utilities. Not for deciding whether a payment is business or personal, and not for tax advice.
+---
+
+# Expense category
+
+Drafted by Claude Code. No accountant has checked it. Suggest only; change nothing.
+
+If it may be personal spending, stop and use `business-or-personal` first.
+
+Answer with one category, the rule number and one line of reason. If two fit, or none, **ask the owner**.
+
+| # | Rule | Status |
+| --- | --- | --- |
+| 1 | **Stock:** goods bought to sell. It is an asset until sold, then becomes cost of goods sold. | draft: verify against IAS 2, paragraphs 6 and 34 |
+| 2 | **Rent:** payment for using the shop space. A long lease may need different treatment, so ask. | draft: verify against IFRS 16, paragraphs 5 and 6 |
+| 3 | **Salary:** pay for staff work. Money the owner takes is not salary. | draft: verify against IAS 19 (short-term employee benefits) |
+| 4 | **Utilities:** electricity, water, internet and phone, recorded in the month they are used. | draft: verify against IFRS Conceptual Framework 1.17 (accrual accounting) |
+| 5 | Anything else, or a mixed payment: ask the owner. | our own judgment, no source |
+
+## Examples (made up)
+
+| Payment | Answer | Rule |
+| --- | --- | --- |
+| Invoice from a medicine distributor | stock | 1 |
+| Monthly payment to the landlord of the shop | rent | 2 |
+| Month-end pay to a counter assistant | salary | 3 |
+| Electricity bill for the shop | utilities | 4 |
+| A new fridge for vaccines | ask the owner | 5 |

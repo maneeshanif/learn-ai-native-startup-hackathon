@@ -22,3 +22,9 @@ Done when: a billing notification is set before any deploy, a Worker with a Dura
 - With `FORCE` removed: still 8 of 8. The README expects a failure here, but `FORCE` only affects the table's owner, and the Worker's role `worker_app` is not the owner.
 - With row-level security disabled: the 4 database tests fail. So they do catch a broken wall.
 - Restored to enabled and forced: 8 of 8 pass again.
+
+## Deploy (2026-12-25)
+
+- Claude Code deployed `ledger-desk-toolkit` with my approval. `/hello`, `/count/<shop>` and `/rows` answered (`cloud.png`).
+- For about a minute after the first deploy, `/hello` and `/rows` returned error 1042, then worked.
+- While row-level security was off, the write test added one made-up row, "should fail", for shop B. It goes when the Neon project is deleted.

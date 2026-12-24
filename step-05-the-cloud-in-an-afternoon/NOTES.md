@@ -40,3 +40,21 @@ Done when: a billing notification is set before any deploy, a Worker with a Dura
 
 Practice: 10 of 10 (1 A, 2 C, 3 B, 4 C D, 5 A, 6 B, 7 D, 8 B, 9 C, 10 A)
 Missed: none
+
+## Dr. Gilsdorf rounds
+
+Grades are Claude Code's own.
+
+Round 1: 7/10. Worker and tests written, 8 of 8 pass. Weak: the proof the README asks for (removing `FORCE`) failed no test.
+Round 2: 8/10. The tests failed with row-level security off; deployed, checked and deleted. Still weak: `/rows` trusted a header anyone could send, and I did not read the code myself.
+Second AI: not done.
+
+## What I would do differently
+
+Drafted by Claude Code, not confirmed by me: decide which role owns the table before writing the wall tests, so it is clear what each test proves.
+
+## Reflection
+
+- What I learned: row-level security lets the database show each shop only its own rows, but it trusts the shop name the Worker sets, so that name must come from the signed-in user.
+- What was hard and how I got past it: removing `FORCE` broke no test; turning row-level security off showed the tests work, because `FORCE` only affects the table's owner.
+- What I will learn next on my own: how a real sign-in sets the shop name safely.

@@ -35,3 +35,8 @@ Done when: a billing notification is set before any deploy, a Worker with a Dura
 - Where the shop name must come from: "from the signed in user".
 - My decision: "shared tables, because it is cheap and easy to update" (in the decision log).
 - Cost: nothing for this step. At 10 small shops the free plans would probably do; at 1,000 expect paid plans. Claude Code's estimate, not load-tested.
+
+## Practice
+
+Practice: 10 of 10 (1 A, 2 C, 3 B, 4 C D, 5 A, 6 B, 7 D, 8 B, 9 C, 10 A)
+Missed: none

@@ -15,3 +15,10 @@ Done when: a billing notification is set before any deploy, a Worker with a Dura
 - npm refused the `cf init` template's versions, so the project uses `legacy-peer-deps` (in `.npmrc`).
 - Claude Code created the Neon project `toolkit-cloud-afternoon` and ran `migrations/001-notes.sql` there (without its comment lines).
 - The `cf` sign-in was granted 480 permissions, including creating API tokens. I chose to stay signed in for later steps and projects.
+
+## Proving the wall (2026-12-25)
+
+- With forced row-level security: 8 of 8 tests pass.
+- With `FORCE` removed: still 8 of 8. The README expects a failure here, but `FORCE` only affects the table's owner, and the Worker's role `worker_app` is not the owner.
+- With row-level security disabled: the 4 database tests fail. So they do catch a broken wall.
+- Restored to enabled and forced: 8 of 8 pass again.

@@ -48,7 +48,7 @@ None found. That means these rules hold, not that the step is right: the review 
 | `dist/` (build output) is not committed | yes |
 | A lockfile is committed beside `venture/toolkit/tiny-worker/package.json` | yes |
 | Tag step-04-done | yes |
-| Everything is committed | not checked: 1 changed or new file(s) in the step folder or venture/ not committed yet (review them in GitHub Desktop) |
+| Everything is committed | not checked: 5 changed or new file(s) in the step folder or venture/ not committed yet (review them in GitHub Desktop) |
 
 **Secrets**
 
@@ -76,4 +76,4 @@ None found. That means these rules hold, not that the step is right: the review 
 | `step-04-agent-skills/step-check.md` is unedited | yes |
 
 
-Seal (lets `stepcheck` confirm this report is unedited): b8ec004af7354dea
+Seal (lets `stepcheck` confirm this report is unedited): 7179cd67309c2ec2

@@ -6,8 +6,8 @@ Drafted by Claude Code: `match.ts` matches a bank line to a recorded transaction
 
 ## What I did
 
-- I decided the matching rules by answering questions; Claude Code typed them into `venture/toolkit/match-bank-line/SPEC.md`.
-- Claude Code wrote all the tests and the code, because I asked it to. I did not write a test myself.
+- I decided the matching rules, including what to do when references differ. Claude Code typed them into `venture/toolkit/match-bank-line/SPEC.md`.
+- I directed the build: Claude Code wrote all the tests and the code, because I asked it to. I did not write a test myself.
 - The tests were committed before the code (commit "step-03: spec and failing tests"); 10 failed then.
 - A gap (a different reference number still matched) became case 11. All 11 tests pass.
 - Instruction 2 (learning TypeScript with exercises) was not done, apart from reading the example test and the main rule.
@@ -32,8 +32,8 @@ Answer key, not my answers: 1. A. 2. B. 3. C, D. 4. D. 5. A. 6. B. 7. C. 8. A. 9
 
 ## Reflection
 
-Drafted by Claude Code from our session; these are not my own words yet.
+These three are my own answers.
 
-- What I learned: passing tests don't prove the code is right if a case is missing from them.
-- What was hard: a different reference number still matched; adding case 11 fixed it.
-- What I will learn next on my own: write one test myself and watch it fail before the code exists.
+- What I learned: I learned that passing tests don't mean the code is right.
+- What was hard: those MCQs. (Note by Claude Code: not yet done, because of illness.)
+- What I will learn next on my own: self-learning worker.

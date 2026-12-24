@@ -34,11 +34,14 @@ Partly our own judgment: keeping shop books apart from the owner's, the "to earn
 
 ## Co-founder talk
 
-Claude Code asked what an owner or accountant checks first to decide what a payment was for. I did not answer it, so no decision was made.
+Claude Code asked what an owner or accountant checks first to decide what a payment was for. On 2026-12-25 my accountant answered in writing, and I passed the answer to Claude Code as checked and approved by the accountant. In this order:
 
-Claude Code's view: rule 3 of `business-or-personal` ("to earn the income or run the shop") still sounds generic.
+1. The invoice, bill or receipt.
+2. The bank statement narration or reference.
+3. Any note or message from the owner that came with the payment.
+4. If it is still unclear, ask the owner before booking anything. Never guess or force a category.
 
-Open question for a real shop owner: "Think of the last payment you were not sure about. What did you look at to decide?"
+Claude Code's view: rule 3 of `business-or-personal` sounded generic, and this order of checks would make it specific. The skill has not been changed.
 
 ## Practice
 

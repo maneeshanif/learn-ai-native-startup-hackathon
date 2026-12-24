@@ -23,7 +23,7 @@ Checked on 2026-12-25 with the work-checker skill. Pass and fail come from the c
 
 Other leads:
 
-- [ ] **Co-founder talk not answered.** "I did not answer it, so no decision was made." (`NOTES.md`).
+- [ ] **Co-founder talk.** Answered with your accountant's order of checks (`NOTES.md`); not yet in the skill.
 - [ ] **Second AI review not done.** "Second AI: not done." (`NOTES.md`).
 
 ## 3. Not checked

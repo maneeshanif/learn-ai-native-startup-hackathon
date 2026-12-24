@@ -22,3 +22,7 @@ Second AI: not done.
 ## What I would do differently
 
 Drafted by Claude Code, not confirmed by me: check each rule's source before writing examples.
+
+## Source check
+
+On 2026-12-24 Claude Code tried to fetch the exact paragraphs from ifrs.org, EUR-Lex and the Australian standards board. None of the paragraphs could be read; ifrs.org showed only summaries. No rule is verified. To do: an accountant checks them, or I read the standards myself.

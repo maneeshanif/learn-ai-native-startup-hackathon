@@ -26,7 +26,9 @@ Drafted by Claude Code, not confirmed by me: write at least one test myself befo
 
 ## Practice
 
-Not done yet: skipped on 2026-12-24 because I was unwell. To do before tagging step-03-done.
+Not taken. I was unwell and asked Claude Code for the answers, so I have no score of my own.
+
+Answer key, not my answers: 1. A. 2. B. 3. C, D. 4. D. 5. A. 6. B. 7. C. 8. A. 9. D. 10. C.
 
 ## Reflection
 

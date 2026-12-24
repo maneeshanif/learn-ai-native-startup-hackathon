@@ -9,6 +9,13 @@ Drafted by Claude Code. All five rules were approved by the founder's accountant
 
 Answer: **business**, **personal**, or **ask the owner**, with the rule number and one line of reason.
 
+**Check in this order**, before answering (approved by the founder's accountant on 2026-12-25):
+
+1. The invoice, bill or receipt.
+2. The bank statement narration or reference.
+3. Any note or message from the owner that came with the payment.
+4. If it is still unclear, ask the owner before booking anything. Never guess or force a category.
+
 | # | Rule | Status |
 | --- | --- | --- |
 | 1 | The shop's books hold the shop's transactions, kept apart from the owner's own. | AI expert, verified against IFRS Conceptual Framework 3.10 and 3.13 to 3.14; applying it to a shop and its owner is our own judgment; approved by the founder's accountant on 2026-12-25 |

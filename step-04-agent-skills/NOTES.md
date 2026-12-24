@@ -41,7 +41,7 @@ Claude Code asked what an owner or accountant checks first to decide what a paym
 3. Any note or message from the owner that came with the payment.
 4. If it is still unclear, ask the owner before booking anything. Never guess or force a category.
 
-Claude Code's view: rule 3 of `business-or-personal` sounded generic, and this order of checks would make it specific. The skill has not been changed.
+Claude Code's view: rule 3 of `business-or-personal` sounded generic, and this order of checks would make it specific. I decided to add this order to the `business-or-personal` skill.
 
 ## Practice
 

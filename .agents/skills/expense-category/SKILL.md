@@ -16,7 +16,7 @@ Answer with one category, the rule number and one line of reason. If two fit, or
 | 1 | **Stock:** goods bought to sell. It is an asset until sold, then becomes cost of goods sold. | AI expert, verified against IAS 2 paragraphs 6 and 34 (EU Regulation 2023/1803) |
 | 2 | **Rent:** payment for using the shop space. A long lease may need different treatment, so ask. | AI expert, verified against IFRS 16 paragraphs 5 and 6 (EU Regulation 2023/1803) |
 | 3 | **Salary:** pay for staff work. Money the owner takes is not salary. | AI expert, verified against IAS 19 paragraph 11 (EU Regulation 2023/1803); the owner sentence is our own judgment |
-| 4 | **Utilities:** electricity, water, internet and phone, recorded in the month they are used. | draft: verify against IFRS Conceptual Framework 1.17 (accrual accounting) |
+| 4 | **Utilities:** electricity, water, internet and phone, recorded in the month they are used. | AI expert, verified against IFRS Conceptual Framework 1.17 (accrual accounting) |
 | 5 | Anything else, or a mixed payment: ask the owner. | our own judgment, no source |
 
 ## Examples (made up)

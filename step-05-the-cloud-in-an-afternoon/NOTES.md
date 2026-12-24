@@ -14,4 +14,4 @@ Done when: a billing notification is set before any deploy, a Worker with a Dura
 - Claude Code built the Worker in `venture/toolkit/cloud-afternoon/` (tests first: 4 failed, then 4 passed locally).
 - npm refused the `cf init` template's versions, so the project uses `legacy-peer-deps` (in `.npmrc`).
 - Claude Code created the Neon project `toolkit-cloud-afternoon` and ran `migrations/001-notes.sql` there (without its comment lines).
-- The `cf` sign-in was granted 480 permissions, including creating API tokens. To do: sign out with `cf auth logout` when the step is finished.
+- The `cf` sign-in was granted 480 permissions, including creating API tokens. I chose to stay signed in for later steps and projects.

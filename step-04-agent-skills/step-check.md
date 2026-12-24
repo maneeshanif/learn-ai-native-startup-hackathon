@@ -47,8 +47,8 @@ None found. That means these rules hold, not that the step is right: the review 
 | `.cloudflare/` is not committed | yes |
 | `dist/` (build output) is not committed | yes |
 | A lockfile is committed beside `venture/toolkit/tiny-worker/package.json` | yes |
-| Tag step-04-done | not checked: not tagged yet: tag the commit in GitHub Desktop once the step is complete (a gate step only once its evidence from real people is in) |
-| Everything is committed | not checked: 2 changed or new file(s) in the step folder or venture/ not committed yet (review them in GitHub Desktop) |
+| Tag step-04-done | yes |
+| Everything is committed | not checked: 1 changed or new file(s) in the step folder or venture/ not committed yet (review them in GitHub Desktop) |
 
 **Secrets**
 
@@ -69,5 +69,11 @@ None found. That means these rules hold, not that the step is right: the review 
 | --- | --- |
 | No Mock A or Mock B question copied into a file you wrote | yes |
 
+**Saved checker reports**
 
-Seal (lets `stepcheck` confirm this report is unedited): 1fb9db6005ed597e
+| Check | Result |
+| --- | --- |
+| `step-04-agent-skills/step-check.md` is unedited | yes |
+
+
+Seal (lets `stepcheck` confirm this report is unedited): b8ec004af7354dea

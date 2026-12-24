@@ -31,3 +31,22 @@ On 2026-12-24 and 2026-12-25 Claude Code read the paragraphs and summarized them
 - From the IFRS Conceptual Framework on ifrs.org (free account): paragraphs 3.10, 3.13, 3.14, 4.69, 4.70 and 1.17.
 
 Partly our own judgment: keeping shop books apart from the owner's, the "to earn the income or run the shop" wording, and "money the owner takes is not salary". Rules about asking the owner have no source.
+
+## Co-founder talk
+
+Claude Code asked what an owner or accountant checks first to decide what a payment was for. I did not answer it, so no decision was made.
+
+Claude Code's view: rule 3 of `business-or-personal` ("to earn the income or run the shop") still sounds generic.
+
+Open question for a real shop owner: "Think of the last payment you were not sure about. What did you look at to decide?"
+
+## Practice
+
+Practice: 11 of 11 (1 D, 2 B, 3 C, 4 A B, 5 C, 6 D, 7 A, 8 C, 9 D, 10 B, 11 D)
+Missed: none
+
+## Reflection
+
+- What I learned: I learned how to write skills with clear descriptions.
+- What was hard and how I got past it: the descriptions were hard; one skill did not load until it was rewritten.
+- What I will learn next on my own: how to test skills on harder real cases.

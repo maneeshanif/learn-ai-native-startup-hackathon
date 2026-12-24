@@ -21,8 +21,10 @@ Answer: **business**, **personal**, or **ask the owner**, with the rule number a
 
 | Payment | Answer | Rule |
 | --- | --- | --- |
+| Owner's home electricity bill, found among the shop's papers | personal, kept out of the shop's books | 1 |
 | Medicine stock bought from a supplier, paid from the shop's account | business | 3 |
 | Owner's child's school fee paid from the shop's till | personal | 2 |
 | Owner takes medicine off the shelf for home | personal | 2 |
 | One phone bill, used for the shop and the family | ask the owner | 4 |
 | Motorbike fuel, no note of the trip | ask the owner | 4 |
+| This month's shared phone bill, after last month's confirmed 70% shop split | ask the owner, offering 70% shop | 5 |

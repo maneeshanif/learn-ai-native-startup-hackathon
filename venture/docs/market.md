@@ -87,4 +87,4 @@ The target needs 41% to 82% of the bakery SAM, or 26% to 51% of both together (3
 
 **The sceptic's case (Claude Code):** winning two shops in five or more, within a year, with no customer yet, is not believable. Medical stores have other rules (expiry, batches, a different accountant's knowledge), so they are a second product more than a second list of names. One accountant at 10 hours a week (about 43 a month) has 13 to 26 minutes per shop at 100 to 200 shops.
 
-**Verdict:** to be written in my words.
+**Verdict (my words):** "I choose B because I want to build a sustainable and profitable business first rather than chase a huge valuation. I have no paying customers yet, so I should focus on solving the bookkeeping problem for Karachi bakeries, getting my first customers, and proving that the business model works. Once it becomes stable, I can think about expanding into other markets."

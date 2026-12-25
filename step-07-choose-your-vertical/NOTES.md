@@ -13,3 +13,7 @@ In my words, lightly tidied by Claude Code. These are ideas, not evidence.
 3. First paying customers: small shop owners, such as medical shop owners or shops in the local market. I have not yet said how I would reach them.
 
 Start with Ledger Desk; look at the medical shop niche later.
+
+## The body of work
+
+I proposed: "Ledger Desk helps small shop owners keep accurate daily financial records and receive accountant-reviewed monthly books, without having to manage the bookkeeping themselves."

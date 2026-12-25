@@ -11,4 +11,4 @@ Done when: `venture/docs/founders.md` says who owns what, how we decide and the 
 ## Source checks
 
 - 2026-12-25, rules 1 to 5: asked whether all five sources say what the rule says, I answered "Yes".
-
+- 2026-12-25, rules 6 to 10: asked whether they match, with the judgment in rules 6 and 8 pointed out, I answered "Yes".

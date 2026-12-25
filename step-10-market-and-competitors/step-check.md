@@ -4,11 +4,8 @@ Made by the work-checker skill (scripts/check.py). No AI: the same files always 
 
 **Read:** `step-10-market-and-competitors/README.md` (its Submission checklist); the files in `step-10-market-and-competitors` and `venture/`; `venture/docs/decision-log.md`; git (tracked files, commits, tags, changes)
 
-## Exceptions to look into (4)
+## Exceptions to look into (1)
 
-- [ ] NOTES.md: the reflection line on what you learned is missing or empty
-- [ ] NOTES.md: the reflection line on what was hard and how you got past it is missing or empty
-- [ ] NOTES.md: the reflection line on what you will learn next on your own is missing or empty
 - [ ] Git: no lockfile committed: pin versions
 
 ## What the code checked
@@ -26,9 +23,9 @@ Made by the work-checker skill (scripts/check.py). No AI: the same files always 
 | NOTES.md starts with your "Done when" sentence | yes |
 | Your Gilsdorf grades (out of 10) are recorded | yes |
 | A practice record (`Practice: 8 of 11 (...)`) | yes |
-| Reflection: what you learned | **no**: the reflection line on what you learned is missing or empty |
-| Reflection: what was hard and how you got past it | **no**: the reflection line on what was hard and how you got past it is missing or empty |
-| Reflection: what you will learn next on your own | **no**: the reflection line on what you will learn next on your own is missing or empty |
+| Reflection: what you learned | yes |
+| Reflection: what was hard and how you got past it | yes |
+| Reflection: what you will learn next on your own | yes |
 
 **The decision log**
 
@@ -73,5 +70,11 @@ Made by the work-checker skill (scripts/check.py). No AI: the same files always 
 | --- | --- |
 | No Mock A or Mock B question copied into a file you wrote | yes |
 
+**Saved checker reports**
 
-Seal (lets `stepcheck` confirm this report is unedited): c84dfa36568fa5dc
+| Check | Result |
+| --- | --- |
+| `step-10-market-and-competitors/step-check.md` is unedited | yes |
+
+
+Seal (lets `stepcheck` confirm this report is unedited): 28621f12108bfe5d

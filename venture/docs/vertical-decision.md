@@ -17,7 +17,7 @@ Ledger Desk helps small shop owners keep accurate daily financial records and re
 | 5 | Twenty buyers reachable in a month | 1 | Plan below; no outreach tried | Can I reach 20 owners, and how many agree to talk? (11, 12) |
 | 6 | A person can check the output | 2 | An accountant can review transactions, investigate exceptions and approve the month | |
 | 7 | Data, with the right to use it | 1 | Receipts, sales summaries and statements could provide it; willingness unproven | Will owners send data regularly and consent to its use? (12) |
-| 8 | A committed domain expert | 1 | An accountant has checked the rules and 20 sample lines; no ongoing commitment yet | Will the accountant commit to ongoing review, and on what terms? (8) |
+| 8 | A committed domain expert | 1 | An accountant has checked the rules and 20 sample lines; no ongoing commitment yet. Route to a signature: this accountant, or a paid review by another, checks and signs before a customer relies on the books | Will the accountant commit to ongoing review, and on what terms? (8) |
 
 Total: 11 of 16.
 

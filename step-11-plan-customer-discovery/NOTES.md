@@ -22,3 +22,12 @@ Claude Code's own, of the interview guide: 8/10 after the audit (past and observ
 ## What I would do differently
 
 Drafted by Claude Code, not confirmed by me: ask "what did not get written down?" as soon as an owner hints at it.
+
+## Reflection
+
+Text I pasted into the chat:
+
+- Learned: "I learned how to prepare interview questions that focus on real past experiences instead of asking people to guess about the future."
+- Hard: "It was hard to think of questions that don't lead people towards a particular answer. I tried to keep them simple and open-ended."
+- Next: "I want to learn how to conduct interviews, understand bakery owners' problems, and analyze their answers."
+

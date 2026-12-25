@@ -25,11 +25,19 @@ Plan to reach 20 owners in Karachi: visit 10 nearby grocery, bakery and general 
 
 ## 3. The beachhead
 
-Not decided yet.
+Bakeries in Karachi. They buy flour, sugar, dairy and packaging often and pay rent, electricity and wages regularly, and the sample lines and accounting rules are already for a bakery. Positioning: Ledger Desk helps bakery owners maintain accurate daily financial records and receive accountant-reviewed monthly books without managing bookkeeping themselves.
+
+Other groups weighed: grocery and general stores; shops already paying a bookkeeper.
+
+What would change it: interviews showing little interest, very low willingness to pay, or difficulty sharing daily records; then grocery and general stores.
 
 ## 4. Work or software
 
-Not decided yet.
+Sell finished, accountant-reviewed books as a service, for a recurring monthly fee. Owners want their records kept, not another application to learn; AI does the routine work and the accountant reviews exceptions and approves the month.
+
+Software was weighed and not chosen.
+
+What would change it: accountant review costing too much, or owners preferring to manage records in software; then a subscription or a hybrid. Start as a service, prove customers pay, measure delivery costs, and only then consider software.
 
 ## 5. The case against, and my answer
 

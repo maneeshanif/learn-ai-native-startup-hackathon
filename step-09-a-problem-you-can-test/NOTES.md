@@ -6,6 +6,17 @@
 
 - Wrote version 1 of the problem and sharpened it to version 4 with Claude Code. Chose the three riskiest assumptions (B, C, E). Several later answers were text from another AI, labelled in `venture/docs/problem.md`.
 
+## Gilsdorf grades
+
+Grades are Claude Code's own, of the problem statement.
+
+- Version 1: 3/10. No clear owner group, no hours, nothing about what they do now.
+- Version 4: 7/10. Names who, how often, how badly and what they do now. All of it is a guess, and willingness to pay is untested.
+
+## What I would do differently
+
+Drafted by Claude Code, not confirmed by me: answer the decisions in my own words before asking another AI.
+
 ## Co-founder talk
 
 Asked which assumption I am most afraid to test, I sent:
@@ -23,3 +34,5 @@ Not my own unaided score: I sent these answers after seeing the same answers sug
 
 - Learned: "I learned a problem statement must be testable with numbers"
 - Hard: "matching the notebook numbers with facts was hard, I used simple examples"
+- Next: "I will learn how to interview bakery owners properly"
+

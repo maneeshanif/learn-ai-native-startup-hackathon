@@ -22,3 +22,4 @@ Not my own unaided score: I sent these answers after seeing the same answers sug
 ## Reflection
 
 - Learned: "I learned a problem statement must be testable with numbers"
+- Hard: "matching the notebook numbers with facts was hard, I used simple examples"

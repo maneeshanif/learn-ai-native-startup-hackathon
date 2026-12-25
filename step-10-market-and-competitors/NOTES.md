@@ -18,3 +18,16 @@ I'd talk to bakery owners, understand what problems the free apps don't solve, a
 
 Practice: 12 of 12 (1 D, 2 B, 3 A, 4 C D, 5 A, 6 B, 7 C, 8 B, 9 A, 10 C, 11 C, 12 C)
 Missed: none
+
+## What I did
+
+- Claude Code researched competitors and wrote `venture/docs/market.md`. I chose the target, the verdict and the expansion order.
+- Link check: asked to open three links, I wrote "i opened it not next and go ahead". It is not clear that they were checked against the file.
+
+## Gilsdorf grades
+
+Claude Code's own, of `market.md`: 6/10. Links are given and guesses are labelled, but only one competitor has reviews, the 809 count is from a volunteer map, the single-shop and owner-bookkeeping shares and the low price are guesses, and no owner has been interviewed.
+
+## What I would do differently
+
+Drafted by Claude Code, not confirmed by me: count bakeries in one area on foot before sizing the city.

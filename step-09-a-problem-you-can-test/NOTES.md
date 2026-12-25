@@ -18,3 +18,7 @@ Practice: 10 of 10 (1 B, 2 C, 3 A, 4 D, 5 A D, 6 C, 7 B, 8 A, 9 D, 10 B)
 Missed: none
 
 Not my own unaided score: I sent these answers after seeing the same answers suggested by another AI.
+
+## Reflection
+
+- Learned: "I learned a problem statement must be testable with numbers"

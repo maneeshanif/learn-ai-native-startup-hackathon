@@ -14,3 +14,7 @@ Claude Code played a free khata app that adds receipt photos and a profit report
 
 I'd talk to bakery owners, understand what problems the free apps don't solve, and ask whether they'd actually pay for someone to handle their bookkeeping accurately and save them time. If they don't see enough value to pay, I'll need to change my offer."
 
+## Practice questions
+
+Practice: 12 of 12 (1 D, 2 B, 3 A, 4 C D, 5 A, 6 B, 7 C, 8 B, 9 A, 10 C, 11 C, 12 C)
+Missed: none

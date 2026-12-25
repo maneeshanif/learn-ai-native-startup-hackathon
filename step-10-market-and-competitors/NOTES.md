@@ -31,3 +31,12 @@ Claude Code's own, of `market.md`: 6/10. Links are given and guesses are labelle
 ## What I would do differently
 
 Drafted by Claude Code, not confirmed by me: count bakeries in one area on foot before sizing the city.
+
+## Reflection
+
+Text I pasted into the chat:
+
+- Learned: "I learned how to research competitors, understand the market, and calculate market size."
+- Hard: "It was hard to know whether bakery owners would actually pay for Ledger Desk. I got past it by comparing competitors and thinking about what value I can offer."
+- Next: "I want to learn how to interview bakery owners and understand their real problems."
+

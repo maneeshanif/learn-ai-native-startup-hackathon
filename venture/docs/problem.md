@@ -35,5 +35,5 @@ The interview questions are Claude Code's drafts. "If false" and the thresholds 
 | Assumption | Must be true | Interview question (about the last time) | Kill criterion | If false |
 | --- | --- | --- | --- | --- |
 | B. Owners would pay someone to fix it | The problem costs enough that they already spent money or real effort on it | "Tell me about the last time your cash and notebook didn't match. What did you do, and what did it cost you?" | Fewer than 4 of 10 owners have already spent money or real effort on it | Change the problem |
-| C. They will share sales and receipts | Owners have let an outsider see their sales records | "Who saw your sales notebook or receipts the last time, and why did you show them?" | to decide | to decide |
+| C. They will share sales and receipts | Owners have let an outsider see their sales records | "Who saw your sales notebook or receipts the last time, and why did you show them?" | Fewer than 4 of 10 owners will show me a real notebook page and sample sales records (suggested by an AI, sent by me) | Reconsider how I collect data, or change the target customer |
 | E. The notebook and receipts are enough for correct books | Most cash in and out leaves a record | "Think of the last day the cash didn't match. What was missing from the notebook?" | to decide | to decide |

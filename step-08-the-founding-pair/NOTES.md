@@ -30,3 +30,4 @@ Missed: none
 ## Reflection
 
 - Learned: An AI can draft bookkeeping rules, but the worker should only use rules a qualified accountant has approved, with a version and source on each.
+- Hard: "For me, collecting the information, then try to approve them."

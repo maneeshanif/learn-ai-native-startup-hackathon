@@ -12,3 +12,4 @@ Done when: `venture/docs/founders.md` says who owns what, how we decide and the 
 
 - 2026-12-25, rules 1 to 5: asked whether all five sources say what the rule says, I answered "Yes".
 - 2026-12-25, rules 6 to 10: asked whether they match, with the judgment in rules 6 and 8 pointed out, I answered "Yes".
+- Rules 11 to 20: not recorded as checked. Asked which I had opened, I answered "Everything fine let's move to next". All twenty rules stay drafts.

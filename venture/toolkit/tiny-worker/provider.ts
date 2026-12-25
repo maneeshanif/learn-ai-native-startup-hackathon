@@ -21,7 +21,8 @@ export default class WorkerProvider {
       createMessage({
         model: this.model,
         max_tokens: 2048,
-        output_config: { effort: "low" },
+        // Haiku 4.5 does not accept the effort setting.
+        ...(this.model === "claude-haiku-4-5" ? {} : { output_config: { effort: "low" as const } }),
         system: "You help keep the books of a made-up bakery. Look up its categories before suggesting one.",
         tools,
         messages,

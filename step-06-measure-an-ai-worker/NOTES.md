@@ -9,3 +9,12 @@ Done when: twenty made-up bank lines have right answers set by me and my account
 - Claude Code wrote twenty made-up bank lines in `venture/toolkit/tiny-worker/golden/cases.jsonl`: fifteen common, three awkward, two costly to get wrong, five held out. The expected answers are left empty for my accountant and me.
 - The twenty expected answers in `golden/cases.jsonl` are the ones I sent in chat.
 - Claude Code built the eval in `venture/toolkit/tiny-worker/` (Promptfoo): code checks the category, claude-opus-5-6 judges only the reason, and Haiku 5.5 is compared with Sonnet 5.6. Haiku is already the cheapest model listed, so the comparison is with a stronger one. 10 unit tests pass without a key.
+- I did not say whether my accountant checked the twenty answers.
+- I asked Claude Code to use Haiku, so the run compared Haiku 5.5 with Haiku 4.5, with Haiku 5.5 as the judge.
+
+## Result (2026-12-25)
+
+- Both models got all 20 categories right, held-out five included (`venture/toolkit/tiny-worker/eval-report.md`).
+- Haiku 5.5 cost about $0.0002 per job and Haiku 4.5 about $0.0019, roughly ten times more.
+- A set on which both score 20 of 20 is probably too easy to tell the models apart, or to show where they fail.
+

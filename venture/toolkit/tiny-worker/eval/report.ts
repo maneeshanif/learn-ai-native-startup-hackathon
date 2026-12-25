@@ -31,7 +31,7 @@ const models: string[] = [...new Set<string>(sets[0].rows.map((r: any) => r.mode
 const usd = (n: number) => `$${n.toFixed(6)}`;
 const grade = (s?: number) => (s === 1 ? "sound" : s === 0.5 ? "weak" : s === 0 ? "wrong" : "not graded");
 
-let out = "# Eval report\n\nWritten by `eval/report.ts`. The category is checked by code; the reason by a judge model (claude-opus-5-6). Costs are for the worker's own calls, not the judge's, at the prices in `prices.ts`.\n\n";
+let out = "# Eval report\n\nWritten by `eval/report.ts`. The category is checked by code; the reason by a judge model (claude-haiku-5-5, the same model as one of the workers, so read its grades with care). Costs are for the worker's own calls, not the judge's, at the prices in `prices.ts`.\n\n";
 out += "| Model | Set | Category right | Reasons sound / weak / wrong | Total cost | Cost per job |\n| --- | --- | --- | --- | --- | --- |\n";
 for (const model of models) {
   for (const set of sets) {
@@ -53,5 +53,10 @@ out += "\n## Cost of each case\n\n| Case | " + models.join(" | ") + " |\n| --- |
 for (const id of [...new Set<number>(all.map((r: any) => r.id))].sort((a, b) => a - b)) {
   out += `| ${id} | ${models.map((m) => usd(all.find((r: any) => r.id === id && r.model === m)?.cost ?? 0)).join(" | ")} |\n`;
 }
+const sum = (m: string) => all.filter((r: any) => r.model === m);
+out += "\n## Comparison (all cases)\n\n" + models.map((m) => {
+  const rows = sum(m);
+  return `- ${m}: ${rows.filter((r: any) => r.right).length} of ${rows.length} right, ${usd(rows.reduce((n: number, r: any) => n + r.cost, 0) / rows.length)} per job.`;
+}).join("\n") + "\n";
 writeFileSync("eval-report.md", out);
 console.log(out.split("## Cost of each case")[0]);

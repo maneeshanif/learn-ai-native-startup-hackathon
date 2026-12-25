@@ -27,3 +27,13 @@ Changed: how often and how badly, from my answer "once a week, about 2 hours". A
 Changed: what they do now, from my answer "They write sales in a notebook and match it with cash". "Fixing the differences" is Claude Code's wording; "weekly" comes from version 1. All of it is a guess.
 
 Grade (Claude Code): 7/10. It can now be proved wrong. Still open: whether the 2 hours is a problem they would pay to remove.
+
+## Three riskiest assumptions (my choice: B, C and E)
+
+The interview questions are Claude Code's drafts. "If false" and the thresholds are mine to set.
+
+| Assumption | Must be true | Interview question (about the last time) | Kill criterion | If false |
+| --- | --- | --- | --- | --- |
+| B. Owners would pay someone to fix it | The problem costs enough that they already spent money or real effort on it | "Tell me about the last time your cash and notebook didn't match. What did you do, and what did it cost you?" | to decide | to decide |
+| C. They will share sales and receipts | Owners have let an outsider see their sales records | "Who saw your sales notebook or receipts the last time, and why did you show them?" | to decide | to decide |
+| E. The notebook and receipts are enough for correct books | Most cash in and out leaves a record | "Think of the last day the cash didn't match. What was missing from the notebook?" | to decide | to decide |

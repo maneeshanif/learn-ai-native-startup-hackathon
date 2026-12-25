@@ -27,6 +27,8 @@ Plan to reach 20 owners in Karachi: visit 10 nearby grocery, bakery and general 
 
 Bakeries in Karachi. They buy flour, sugar, dairy and packaging often and pay rent, electricity and wages regularly, and the sample lines and accounting rules are already for a bakery. Positioning: Ledger Desk helps bakery owners maintain accurate daily financial records and receive accountant-reviewed monthly books without managing bookkeeping themselves.
 
+Rule set before any interview: of 10 bakery owners, 0 to 3 agreeing to a two-week supervised trial means drop bakeries; 4 to 6, investigate further without committing; 7 to 10, continue to a pilot. Agreement means sharing real sales and expense records for two weeks, permitting their processing and reviewing the results. "Interesting idea" does not count, and agreement does not show willingness to pay.
+
 Other groups weighed: grocery and general stores; shops already paying a bookkeeper.
 
 What would change it: interviews showing little interest, very low willingness to pay, or difficulty sharing daily records; then grocery and general stores.

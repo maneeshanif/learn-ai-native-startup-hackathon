@@ -31,3 +31,8 @@ My choice: "Haiku 5.5 cause its cost is also good". I also said its reasons were
 ## Practice
 
 The first answers to the ten practice questions were sent by my accountant, not by me: 9 of 10, missed question 5 (Domain 1, 1.3). They are not my own score.
+
+My own answers, sent afterwards (question 5 had already been explained to me):
+
+Practice: 9 of 10 (1 B, 2 D, 3 A C, 4 B, 5 A, 6 A, 7 C, 8 D, 9 C, 10 A)
+Missed: 5 (Domain 1, 1.3, re-read Key concepts)

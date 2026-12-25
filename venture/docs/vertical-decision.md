@@ -1,0 +1,42 @@
+# Ledger Desk: vertical decision (draft, finalized at the Idea gate in step 15)
+
+Date: 2026-12-25. The scores are a preliminary assessment, not market validation.
+
+## 1. The body of work
+
+Ledger Desk helps small shop owners keep accurate daily financial records and receive accountant-reviewed monthly books, without having to manage the bookkeeping themselves.
+
+## 2. The eight tests
+
+| # | Test | Score | Evidence | Open question (step that answers it) |
+| --- | --- | --- | --- | --- |
+| 1 | One body of work, not an industry | 2 | The service is defined: daily records and monthly reviewed books for small shops | |
+| 2 | Recurs often enough | 2 | Shops have daily sales, purchases and expenses, and monthly reporting | |
+| 3 | Costs the buyer real time or money today | 1 | Likely; no owner interviewed or cost measured | What does bookkeeping cost an owner now, in hours and money? (12) |
+| 4 | A buyer can say yes without a committee | 1 | A small shop owner likely can; not checked | Who decides and pays? (12) |
+| 5 | Twenty buyers reachable in a month | 1 | Plan below; no outreach tried | Can I reach 20 owners, and how many agree to talk? (11, 12) |
+| 6 | A person can check the output | 2 | An accountant can review transactions, investigate exceptions and approve the month | |
+| 7 | Data, with the right to use it | 1 | Receipts, sales summaries and statements could provide it; willingness unproven | Will owners send data regularly and consent to its use? (12) |
+| 8 | A committed domain expert | 1 | An accountant has checked the rules and 20 sample lines; no ongoing commitment yet | Will the accountant commit to ongoing review, and on what terms? (8) |
+
+Total: 11 of 16.
+
+Plan to reach 20 owners in Karachi: visit 10 nearby grocery, bakery and general stores; 5 through introductions; 5 through WhatsApp and local business networks. Ask about their current bookkeeping, monthly cost and frustrations, and offer a small supervised trial to those interested.
+
+## 3. The beachhead
+
+Not decided yet.
+
+## 4. Work or software
+
+Not decided yet.
+
+## 5. The case against, and my answer
+
+Claude Code's five objections, most serious first: owners will not send data regularly; small shops will not pay enough; accountant review costs more than a shop pays; unrecorded cash makes the figures wrong; existing apps or local accountants are good enough.
+
+Answer to the first (sent as my accountant's): make it very simple and build around habits owners already have, such as sending receipt photos and daily sales totals on WhatsApp, with a daily reminder and a weekly list of missing records. It is not proven that owners will do this consistently.
+
+## 6. The entry route
+
+Not decided yet.

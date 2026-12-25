@@ -36,3 +36,10 @@ My own answers, sent afterwards (question 5 had already been explained to me):
 
 Practice: 9 of 10 (1 B, 2 D, 3 A C, 4 B, 5 A, 6 A, 7 C, 8 D, 9 C, 10 A)
 Missed: 5 (Domain 1, 1.3, re-read Key concepts)
+
+## Still open (moved on to Step 7 on 2026-12-25)
+
+- Defence 1 video: record it and link it at the top of this file.
+- Second AI review.
+- Gilsdorf grades, what I would do differently, and my reflection.
+- Checker run, then tag `step-06-done`.

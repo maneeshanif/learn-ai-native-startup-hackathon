@@ -49,4 +49,8 @@ Strongest point: number 3, because the owners I chose are the ones who already a
 
 ### What I changed, and what I did not
 
-To be written.
+Text suggested by another AI, which I sent as my answer:
+
+"I will keep targeting single-shop bakery owners who maintain their own books. They may not want to hire a full-time bookkeeper, but they might pay for an affordable service that saves time and keeps their records accurate. I will test this through interviews."
+
+Changed: nothing in the target. Not changed: the customer, until the interviews say otherwise.

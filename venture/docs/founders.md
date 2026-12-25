@@ -14,7 +14,15 @@ Ledger Desk has one founder. A human accountant is the intended accounting exper
 
 ## How we decide
 
-The founder makes the final decisions. A customer may rely on finalized books only after a qualified human accountant signs them off. How a disagreement on an accounting question is settled: to be decided.
+The founder makes the final decisions. A customer may rely on finalized books only after a qualified human accountant signs them off. On accounting matters a qualified accountant's professional judgment takes priority. When we disagree:
+
+1. The accountant explains the treatment and the reasoning.
+2. We check the accounting standards, regulations and official sources.
+3. If we still disagree, we get a second opinion from another qualified accountant.
+4. Until it is resolved, the transaction is flagged and not finalized.
+5. I make the final business decisions, but I cannot override professional accounting requirements.
+
+Owning the business does not give me authority over professional accounting judgment.
 
 ## Time and commitment
 

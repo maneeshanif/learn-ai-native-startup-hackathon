@@ -1,4 +1,4 @@
-# Review contract, version 1 (draft, unsigned)
+# Review contract, version 1 (working draft, not yet signed by an accountant)
 
 Drafted by Claude Code from twenty **draft** rules in `venture/ksor/knowledge/rules/`. None is approved yet. It covers one bakery's books for one month.
 
@@ -36,5 +36,5 @@ The month is not final and goes to no customer as final. Each problem is written
 
 | Role | Signature | Date |
 | --- | --- | --- |
-| Founder (accepts as a draft) | | |
+| Founder (accepts as a draft) | "I accept it", given in chat | 2026-12-25 |
 | Qualified accountant | | |

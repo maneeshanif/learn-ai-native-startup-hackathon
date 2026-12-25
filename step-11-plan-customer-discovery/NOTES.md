@@ -10,3 +10,15 @@
 
 Claude Code played a busy owner; I asked the questions. A probe turned a vague answer into a story. I decided: no change to the guide.
 
+## Practice questions
+
+Practice: 10 of 10 (1 A, 2 C, 3 B, 4 A D, 5 C, 6 B, 7 D, 8 A, 9 D, 10 C)
+Missed: none
+
+## Gilsdorf grades
+
+Claude Code's own, of the interview guide: 8/10 after the audit (past and observation questions, all three risks covered, no pitch). The first draft was 7/10: two questions assumed or invited an answer. Not yet tried on a real owner.
+
+## What I would do differently
+
+Drafted by Claude Code, not confirmed by me: ask "what did not get written down?" as soon as an owner hints at it.

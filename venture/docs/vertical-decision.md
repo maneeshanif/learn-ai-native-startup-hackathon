@@ -17,7 +17,7 @@ Ledger Desk helps small shop owners keep accurate daily financial records and re
 | 5 | Twenty buyers reachable in a month | 1 | Plan below; no outreach tried | Can I reach 20 owners, and how many agree to talk? (11, 12) |
 | 6 | A person can check the output | 2 | An accountant can review transactions, investigate exceptions and approve the month | |
 | 7 | Data, with the right to use it | 1 | Receipts, sales summaries and statements could provide it; willingness unproven | Will owners send data regularly and consent to its use? (12) |
-| 8 | A committed domain expert | 1 | An accountant has checked the rules and 20 sample lines; no ongoing commitment yet. Route to a signature: this accountant, or a paid review by another, checks and signs before a customer relies on the books | Will the accountant commit to ongoing review, and on what terms? (8) |
+| 8 | A committed domain expert | 1 | No human expert yet. An AI accounting assistant stands in for drafts; rules it gives must be verified against primary sources. Route to a signature: a qualified accountant, paid review or partner, checks and signs before a customer relies on the books | Which qualified accountant will review and sign, and on what terms? (8) |
 
 Total: 11 of 16.
 
@@ -45,7 +45,7 @@ What would change it: accountant review costing too much, or owners preferring t
 
 Claude Code's five objections, most serious first: owners will not send data regularly; small shops will not pay enough; accountant review costs more than a shop pays; unrecorded cash makes the figures wrong; existing apps or local accountants are good enough.
 
-Answer to the first (sent as my accountant's): make it very simple and build around habits owners already have, such as sending receipt photos and daily sales totals on WhatsApp, with a daily reminder and a weekly list of missing records. It is not proven that owners will do this consistently.
+Answer to the first (written by the AI accounting assistant): make it very simple and build around habits owners already have, such as sending receipt photos and daily sales totals on WhatsApp, with a daily reminder and a weekly list of missing records. It is not proven that owners will do this consistently.
 
 ## 6. The entry route
 

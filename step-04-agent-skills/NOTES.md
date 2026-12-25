@@ -9,7 +9,7 @@ Done when: two expert skills and one founder skill are written and tested, and e
 - I chose two expert decisions, business-or-personal and expense category, and decided how a repeating shared bill is handled.
 - Claude Code wrote the three skills and their tests, and ran the tests.
 - One miss: the first interview input did not load `interview-debrief`. The description was rewritten and all four then behaved.
-- The rules that have a source were checked by Claude Code against the text, and I accepted them on its plain-English summary. My accountant then approved all ten rules (see Source check).
+- The rules that have a source were checked by Claude Code against the text, and I accepted them on its plain-English summary. An AI accounting assistant then marked all ten right (see Source check); that is not a professional approval.
 
 ## Dr. Gilsdorf rounds
 
@@ -25,7 +25,7 @@ Drafted by Claude Code, not confirmed by me: check each rule's source before wri
 
 ## Source check
 
-On 2026-12-24 and 2026-12-25 Claude Code read the paragraphs and summarized them in plain English, and I accepted the summaries. On 2026-12-25 my accountant replied in writing to the ten rules, and I passed the reply to Claude Code: every rule was marked right, with no changes. The accountant saw the plain-English list of rules, not the skill files or their examples.
+On 2026-12-24 and 2026-12-25 Claude Code read the paragraphs and summarized them in plain English, and I accepted the summaries. On 2026-12-25 an AI accounting assistant replied to the ten rules, and I passed the reply to Claude Code: every rule was marked right, with no changes. The assistant saw the plain-English list of rules, not the skill files or their examples.
 
 - From EU Regulation 2023/1803 on EUR-Lex: IAS 2 paragraphs 6 and 34, IAS 19 paragraph 11, IFRS 16 paragraphs 5 and 6.
 - From the IFRS Conceptual Framework on ifrs.org (free account): paragraphs 3.10, 3.13, 3.14, 4.69, 4.70 and 1.17.
@@ -34,7 +34,7 @@ Partly our own judgment: keeping shop books apart from the owner's, the "to earn
 
 ## Co-founder talk
 
-Claude Code asked what an owner or accountant checks first to decide what a payment was for. On 2026-12-25 my accountant answered in writing, and I passed the answer to Claude Code as checked and approved by the accountant. In this order:
+Claude Code asked what an owner or accountant checks first to decide what a payment was for. On 2026-12-25 the AI accounting assistant answered, and I passed the answer to Claude Code. No qualified accountant has approved it. In this order:
 
 1. The invoice, bill or receipt.
 2. The bank statement narration or reference.
@@ -53,3 +53,7 @@ Missed: none
 - What I learned: I learned how to write skills with clear descriptions.
 - What was hard and how I got past it: the descriptions were hard; one skill did not load until it was rewritten.
 - What I will learn next on my own: how to test skills on harder real cases.
+
+## Correction (2026-12-25)
+
+The "accountant" I quoted is an AI accounting assistant, not a person. Earlier entries said a real or human accountant; that was wrong. No qualified human accountant has checked or approved anything yet. The entries above are corrected.

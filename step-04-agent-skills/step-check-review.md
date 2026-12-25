@@ -13,7 +13,7 @@ Checked on 2026-12-25 with the work-checker skill. Pass and fail come from the c
 - [ ] **Fork synced.** Not part of the code's check.
 - [ ] **Skills and tests.** Three skills in `venture/skills/`, each with `SKILL.md` and `TESTS.md`.
 - [ ] **Every rule has an example and a source.** Partly. Business-or-personal rules 4 and 5 and expense-category rule 5 say "no source": they are judgment rules.
-- [ ] **Sources checked by you.** Weak. The skill says a verified rule "was accepted by the founder on Claude Code's plain-English summary". You did not read the paragraphs yourself. Since then your accountant has approved all ten rules in writing (`NOTES.md`, Source check).
+- [ ] **Sources checked by you.** Weak. The skill says a verified rule "was accepted by the founder on Claude Code's plain-English summary". You did not read the paragraphs yourself. Corrected: the reply that followed came from an AI accounting assistant, so no qualified accountant has approved the rules (`NOTES.md`, Correction).
 - [ ] **A miss and the rewritten description.** "On the first run the first input did not load the skill" (`venture/skills/interview-debrief/TESTS.md`).
 - [ ] **No real names or contacts.** The code found no email or phone number; test inputs are marked made up.
 - [ ] **NOTES.md.** The "Done when" and "What I would do differently" lines are marked as drafted by Claude Code.
@@ -23,7 +23,7 @@ Checked on 2026-12-25 with the work-checker skill. Pass and fail come from the c
 
 Other leads:
 
-- [ ] **Co-founder talk.** Answered with your accountant's order of checks (`NOTES.md`); added to the `business-or-personal` skill.
+- [ ] **Co-founder talk.** Answered with the AI accounting assistant's order of checks (`NOTES.md`); added to the `business-or-personal` skill.
 - [ ] **Second AI review not done.** "Second AI: not done." (`NOTES.md`).
 
 ## 3. Not checked

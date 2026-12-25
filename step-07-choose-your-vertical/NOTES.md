@@ -20,7 +20,7 @@ I proposed: "Ledger Desk helps small shop owners keep accurate daily financial r
 
 ## Strongest objection: will owners send data every day?
 
-Answer sent as my accountant's:
+Answer written by the AI accounting assistant and sent by me:
 
 - Only if it is very simple and saves more time than it takes: receipt photos and daily sales totals on WhatsApp, bank statements when available, and a question to the owner when something is unclear.
 - "We haven't proven that shop owners will actually do this consistently."
@@ -56,3 +56,6 @@ Drafted by Claude Code, not confirmed by me: talk to two or three bakery owners 
 - What was hard and how I got past it: choosing bakeries without customer evidence; I set a measurable rule, fewer than 4 of 10 owners agreeing to a two-week trial means dropping bakeries.
 - What I will learn next on my own: how to validate Ledger Desk with real bakery owners, measure accuracy and accountant-review cost, and build pricing and a way to win customers.
 
+## Correction (2026-12-25)
+
+The "accountant" I quoted is an AI accounting assistant, not a person. Earlier entries said a real or human accountant; that was wrong. No qualified human accountant has checked or approved anything yet. The entries above are corrected.

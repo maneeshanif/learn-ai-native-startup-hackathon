@@ -1,0 +1,37 @@
+description: Categorize made-up bank lines for a made-up bakery
+
+prompts:
+  - "{{line}}"
+
+providers:
+  - id: file://provider.ts
+    label: haiku-5-5
+    config:
+      model: claude-haiku-5-5
+  - id: file://provider.ts
+    label: sonnet-5-6
+    config:
+      model: claude-sonnet-5-6
+
+defaultTest:
+  options:
+    provider: file://judge.ts
+    rubricPrompt: |
+      A bookkeeping assistant categorized a bank line. Grade only its reason, not the format.
+      Bank line: {{line}}
+      Correct category, set by a person: {{expected}}
+      Assistant's answer: {{output}}
+      Rubric: {{rubric}}
+      Reply with JSON only: {"pass": boolean, "score": number, "reason": "one sentence"}
+  assert:
+    - type: javascript
+      value: file://eval/category.ts
+      metric: category
+    - type: llm-rubric
+      metric: reason
+      value: >
+        sound (pass true, score 1): the reason follows from the bank line and supports the answer.
+        weak (pass true, score 0.5): the answer may be right but the reason is vague or assumes a fact the line does not show.
+        wrong (pass false, score 0): the reason is incorrect or contradicts the bank line.
+
+tests: file://tests.ts

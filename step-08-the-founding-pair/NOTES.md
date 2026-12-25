@@ -26,3 +26,7 @@ Done when: `venture/docs/founders.md` says who owns what, how we decide and the 
 
 Practice: 10 of 10 (1 D, 2 C, 3 A, 4 B C, 5 A, 6 B, 7 D, 8 A, 9 B, 10 D)
 Missed: none
+
+## Reflection
+
+- Learned: An AI can draft bookkeeping rules, but the worker should only use rules a qualified accountant has approved, with a version and source on each.

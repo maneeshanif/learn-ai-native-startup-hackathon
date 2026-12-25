@@ -65,4 +65,26 @@ The 60%, 50%, 10% and both prices are guesses. SAM uses the higher price. 809 co
 
 ## 6. The road to scale
 
-Waiting for my own target, multiple and guess in `NOTES.md`.
+**My target:** "3 to 4 lakh per month" in the first year, "bakeries first then medical stores", at PKR 2,000 to 3,000 a shop.
+
+I set an earnings target, not a company value, so no revenue multiple is used.
+
+| Monthly revenue | Yearly | Shops at PKR 2,000 | Shops at PKR 3,000 |
+| --- | --- | --- | --- |
+| 3 lakh (300,000) | 36 lakh | 150 | 100 |
+| 4 lakh (400,000) | 48 lakh | 200 | 134 |
+
+Calculation: monthly revenue ÷ price, rounded up. Yearly is monthly × 12, at full run rate, not total first-year revenue.
+
+**Expansion path:** bakeries, then medical stores.
+
+| Market | Mapped shops | SAM shops (same 60% × 50% guesses) | SAM a year at PKR 2,000 to 3,000 |
+| --- | --- | --- | --- |
+| Bakeries | 809 | 243 | PKR 58 to 87 lakh |
+| [Pharmacies](https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%3B%28nwr%5B%22amenity%22%3D%22pharmacy%22%5D%2824.74%2C66.65%2C25.65%2C67.60%29%3B%29%3Bout%20count%3B) (OpenStreetMap, 2026-12-26, incomplete) | 491 | 147 | PKR 35 to 53 lakh |
+
+The target needs 41% to 82% of the bakery SAM, or 26% to 51% of both together (390 shops).
+
+**The sceptic's case (Claude Code):** winning two shops in five or more, within a year, with no customer yet, is not believable. Medical stores have other rules (expiry, batches, a different accountant's knowledge), so they are a second product more than a second list of names. One accountant at 10 hours a week (about 43 a month) has 13 to 26 minutes per shop at 100 to 200 shops.
+
+**Verdict:** to be written in my words.

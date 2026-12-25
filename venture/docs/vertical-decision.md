@@ -47,4 +47,13 @@ Answer to the first (sent as my accountant's): make it very simple and build aro
 
 ## 6. The entry route
 
-Not decided yet.
+Native first: Ledger Desk keeps the records itself; integrations come later when customers ask.
+
+| Question | Answer |
+| --- | --- |
+| API maturity: what do bakeries use, and can it connect? | Unknown; I have not visited or interviewed any bakery |
+| Marketplace presence | Unknown until the software is known |
+| Fragmentation | Likely that bakeries differ; an assumption, not evidence |
+| AI applicability | Yes: daily sales, supplier purchases, expenses, bank lines and monthly books are recurring work an accountant can check |
+
+Why: it serves bakeries on notebooks and paper, keeps the workflow and data structure mine, and needs no vendor approval. What would change it: the first 10 to 20 bakery interviews showing most use the same accounting software and want to keep their records there.

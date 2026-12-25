@@ -1,0 +1,228 @@
+{
+  "format": 1,
+  "build_id": "sha256:82f783825c43707a15386e332e2b7c32f60b180e61dde8529b02f89ecf10bc72",
+  "ksor_version": "0.0.85",
+  "okf": {
+    "version": "0.2",
+    "commit": "ad30107c31c06aec8a7d5636e0d1058118604e6f",
+    "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
+  },
+  "source_commit": null,
+  "dirty": true,
+  "as_of": "2026-12-25T12:27:03.165Z",
+  "drafts": "hidden",
+  "instance_sha256": "11ed74c89430deaee3dd7fee4231a210730040f4cede994f978f4643a331e3ff",
+  "policy_sha256": "648a97b411fd00671d06fd1a21ec0881134c515d59c00e37d0651da55b1e96bb",
+  "people_sha256": "9dfec2d854cf60f07904543fb0bf0d842c2bebb5bc533ec15efc7833a11e66e5",
+  "ledger_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "ledger_entries": [],
+  "audiences": {
+    "registry": [],
+    "viewers": {
+      "public": [
+        "public"
+      ]
+    }
+  },
+  "documents": [
+    {
+      "path": "rules/accrual-basis.md",
+      "sha256": "a881c0c53054c9e4d95d80936f59ccc5697a12f3ac5f714362b1e0e23f7d3a81",
+      "status": "draft",
+      "audience": [
+        "public"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/corrections.md",
+      "sha256": "e1136ddfc6f5d3c94ee90e7a28bbaa9990a3868205f61df8807918fe863be7a0",
+      "status": "draft",
+      "audience": [
+        "public"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/cost-of-goods-sold.md",
+      "sha256": "7cdeefe241b5dfdddd7b65b1a75e28a6dfd3fdae6618c7a50c0e580a083ed0d0",
+      "status": "draft",
+      "audience": [
+        "public"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/cost-of-stock.md",
+      "sha256": "17d4402c258bf8c3b364244a2517726fa3acf1750ca1f52763e8abc6bb444af3",
+      "status": "draft",
+      "audience": [
+        "public"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/customer-refunds.md",
+      "sha256": "84416b40d522fc9e0ef8dd3c70b571dd67ed51956c40f2f51d35e8bf83d0ad87",
+      "status": "draft",
+      "audience": [
+        "public"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/equipment.md",
+      "sha256": "1f79ea5fed4cf6c901e2ca1806bcbe5928a4b11deb24ca318571261e6d8ad548",
+      "status": "draft",
+      "audience": [
+        "public"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/equipment-cost.md",
+      "sha256": "ee69a4e09b372e0362c6461099450cef42d61916073972bbbf3ea69dcf0f8e39",
+      "status": "draft",
+      "audience": [
+        "public"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/loans.md",
+      "sha256": "8163528d12641ce8f6dceddbc5072649740f992c5baf22d7f5815f52e3a04b86",
+      "status": "draft",
+      "audience": [
+        "public"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/no-netting.md",
+      "sha256": "173d6d5348294f43b3c44bcab4e32d012b292cc2a16045524b068c70573f62d8",
+      "status": "draft",
+      "audience": [
+        "public"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/own-transfers.md",
+      "sha256": "aad40969143a5d60c846ac8399daebd21a42bfcdc4508356eeb5e0dfedd727ad",
+      "status": "draft",
+      "audience": [
+        "public"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/owner-money.md",
+      "sha256": "d23228989b690924ca23312d6e2659b7a7ef54adbf3065d0192fc69cfb722751",
+      "status": "draft",
+      "audience": [
+        "public"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/rent.md",
+      "sha256": "7946870ef1c753b54379e0f59ce8569379dec06065957441f3548b9f0f2ecb4a",
+      "status": "draft",
+      "audience": [
+        "public"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/repairs.md",
+      "sha256": "312e3f6a6523a8bf23f76c44afb9e3808b0ca9f8c94aa0d7b2d59b4285221f1e",
+      "status": "draft",
+      "audience": [
+        "public"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/sales-recognition.md",
+      "sha256": "ac4b3f320bd2d8ded578dba1f00f9e0148b4096f915b768d2d43069155525611",
+      "status": "draft",
+      "audience": [
+        "public"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/sales-tax.md",
+      "sha256": "840cb49f03d91b99260bf2e1f9376a3d5dc23d40609289bd0ad8411e4f019bdc",
+      "status": "draft",
+      "audience": [
+        "public"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/spoiled-stock.md",
+      "sha256": "5e1f56f381ef3e578b6fbd84106631db64ade7440e6b2d07dab21054efc2c6f0",
+      "status": "draft",
+      "audience": [
+        "public"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/stock-is-an-asset.md",
+      "sha256": "255bd1a78db3a40560192e3c427a3239442ee3b86b61279e1405e769eccf6c71",
+      "status": "draft",
+      "audience": [
+        "public"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/stock-value.md",
+      "sha256": "daaea7f29807b36826dc96aec9ab7e0bd4b8b1038d89e64724f4a743ee6c48e6",
+      "status": "draft",
+      "audience": [
+        "public"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/supplier-discounts.md",
+      "sha256": "0699c41523e3e8f75390cfad1a8a2664f03b1d33b995dbce6ee290ce019d9821",
+      "status": "draft",
+      "audience": [
+        "public"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/wages.md",
+      "sha256": "5b52de407d7f4dbc137ba84e5d0284450269c3c0b4cbd4d8797b3485ed393407",
+      "status": "draft",
+      "audience": [
+        "public"
+      ],
+      "admitted": []
+    }
+  ],
+  "companions": [],
+  "assets": [],
+  "indexes": [
+    {
+      "path": "index.md",
+      "sha256": "b3a3bbbcbbea798cccd6aea1ed93454d8cfa2013e62de39026300b745c406725"
+    },
+    {
+      "path": "rules/index.md",
+      "sha256": "a6837f4aa7db583490b9713adedc1427143d50be6457f869cec91365ff68a253"
+    }
+  ],
+  "bundles": [
+    {
+      "viewer": "public",
+      "sha256": "e513959c658d67e3208d80b9ade6067d4fd1eebdc12321bd6e70aaebdfc7add1",
+      "files": 1
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# Who has authority over this record.
+# The accounting expert is not yet committed, so the founder approves, only after
+# checking a rule's source ("AI expert, verified against [source]"). When an accountant
+# joins, make their role the approval authority and have them approve every rule again.
+# No AI and no tool appears here: nothing is ever approved by a tool.
+version: "0.1"
+approval_authorities:
+  - actors: [human:founder]
+takedown_authorities:
+  actors: [human:founder]

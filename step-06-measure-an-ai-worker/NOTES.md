@@ -9,7 +9,7 @@ Done when: twenty made-up bank lines have right answers set by me and my account
 - Claude Code wrote twenty made-up bank lines in `venture/toolkit/tiny-worker/golden/cases.jsonl`: fifteen common, three awkward, two costly to get wrong, five held out. The expected answers are left empty for my accountant and me.
 - The twenty expected answers in `golden/cases.jsonl` are the ones I sent in chat.
 - Claude Code built the eval in `venture/toolkit/tiny-worker/` (Promptfoo): code checks the category, claude-opus-5-6 judges only the reason, and Haiku 5.5 is compared with Sonnet 5.6. Haiku is already the cheapest model listed, so the comparison is with a stronger one. 10 unit tests pass without a key.
-- I did not say whether my accountant checked the twenty answers.
+- My accountant, a real person, later confirmed checking the twenty answers.
 - I asked Claude Code to use Haiku, so the run compared Haiku 5.5 with Haiku 4.5, with Haiku 5.5 as the judge.
 
 ## Result (2026-12-25)
@@ -27,3 +27,7 @@ My choice: "Haiku 5.5 cause its cost is also good". I also said its reasons were
 - I asked Claude Code to say what matters first, then gave my answer, which follows my accountant's recommendation: 95 of 100 for ordinary lines and 100 of 100 for risky lines, with every transaction reviewed by an accountant.
 - "Ask the owner" is better than an unsupported guess, but too many questions reduce the value.
 - These are targets, not proven performance: a 20-line test cannot show 95 or 100 percent.
+
+## Practice
+
+The first answers to the ten practice questions were sent by my accountant, not by me: 9 of 10, missed question 5 (Domain 1, 1.3). They are not my own score.

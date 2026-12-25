@@ -15,6 +15,8 @@ Done when: `venture/docs/founders.md` says who owns what, how we decide and the 
 - Rules 11 to 20: not recorded as checked. Asked which I had opened, I answered "Everything fine let's move to next". All twenty rules stay drafts.
 - I accepted review contract version 1 as a working draft ("I accept it"). No accountant has signed it.
 
+- 2026-12-25: I report that the accountant agreed to help, "10 hours free", and will read the rules at night. Nothing is read or approved yet.
+
 ## Still open
 
 - The twenty rules are drafts: check the sources of 11 to 20, then approve.

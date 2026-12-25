@@ -5,11 +5,11 @@ description: Use when a payment or receipt needs deciding as a shop's business e
 
 # Business or personal
 
-Drafted by Claude Code. No qualified human accountant has approved these rules; an AI accounting assistant replied to them on 2026-12-25. A rule marked verified was accepted by the founder on Claude Code's plain-English summary of the paragraph. Suggest only; change nothing.
+Drafted by Claude Code. No formal accountant approval is recorded; a reply in the accountant's name on 2026-12-25 is not yet confirmed. A rule marked verified was accepted by the founder on Claude Code's plain-English summary of the paragraph. Suggest only; change nothing.
 
 Answer: **business**, **personal**, or **ask the owner**, with the rule number and one line of reason.
 
-**Check in this order**, before answering (suggested by an AI accounting assistant; no qualified accountant has approved it):
+**Check in this order**, before answering (from a reply in the accountant's name, not yet confirmed):
 
 1. The invoice, bill or receipt.
 2. The bank statement narration or reference.

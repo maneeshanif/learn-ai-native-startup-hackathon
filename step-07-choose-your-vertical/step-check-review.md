@@ -10,7 +10,7 @@ Checked on 2026-12-25 with the work-checker skill. Pass and fail come from [`ste
 
 - [ ] **No demand evidence.** "no interview" stands behind tests 3, 4, 5 and 7 (`venture/docs/vertical-decision.md`, section 2).
 - [ ] **Expert commitment.** "no ongoing commitment yet" (same table, test 8). No human accountant yet; step 8 is about this.
-- [ ] **Answer from an AI.** The answer to the strongest objection was written by the AI accounting assistant (section 5). Check that you agree with it.
+- [ ] **Unconfirmed answer.** The answer to the strongest objection was sent in the accountant's name (section 5). Check that you agree with it.
 - [ ] **Why bakeries.** "the sample lines and accounting rules are already for a bakery" (section 3) is convenience, not demand.
 - [ ] **Second AI review not done.** "Second AI: not done." (`NOTES.md`).
 - [ ] **Drafted lines.** "Done when" and "What I would do differently" are Claude Code's drafts.

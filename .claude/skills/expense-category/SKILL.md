@@ -5,7 +5,7 @@ description: Use when a business payment needs a bookkeeping category such as st
 
 # Expense category
 
-Drafted by Claude Code. No qualified human accountant has approved these rules; an AI accounting assistant replied to them on 2026-12-25. A rule marked verified was accepted by the founder on Claude Code's plain-English summary of the paragraph. Suggest only; change nothing.
+Drafted by Claude Code. No formal accountant approval is recorded; a reply in the accountant's name on 2026-12-25 is not yet confirmed. A rule marked verified was accepted by the founder on Claude Code's plain-English summary of the paragraph. Suggest only; change nothing.
 
 If it may be personal spending, stop and use `business-or-personal` first.
 

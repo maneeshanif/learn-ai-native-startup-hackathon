@@ -20,4 +20,9 @@ Done when: `venture/docs/founders.md` says who owns what, how we decide and the 
 - The twenty rules are drafts: check the sources of 11 to 20, then approve.
 - Meeting with the accountant: rules, commitment, hours and pay, and signature on the contract.
 - `founders.md`: what happens if time changes, and who owns customer relationships.
-- Co-founder talk, practice questions, Gilsdorf grades, reflection, checker run, then tag `step-08-done`.
+- Co-founder talk, Gilsdorf grades, reflection, checker run, then tag `step-08-done`.
+
+## Practice questions
+
+Practice: 10 of 10 (1 D, 2 C, 3 A, 4 B C, 5 A, 6 B, 7 D, 8 A, 9 B, 10 D)
+Missed: none

@@ -21,3 +21,9 @@ Done when: twenty made-up bank lines have right answers set by me and my account
 ## Which model
 
 My choice: "Haiku 5.5 cause its cost is also good". I also said its reasons were graded sound 10 out of 10; Claude Code corrected this: 10 of 20 were sound and 10 weak, none wrong.
+
+## Co-founder talk: quality bar
+
+- I asked Claude Code to say what matters first, then gave my answer, which follows my accountant's recommendation: 95 of 100 for ordinary lines and 100 of 100 for risky lines, with every transaction reviewed by an accountant.
+- "Ask the owner" is better than an unsupported guess, but too many questions reduce the value.
+- These are targets, not proven performance: a 20-line test cannot show 95 or 100 percent.

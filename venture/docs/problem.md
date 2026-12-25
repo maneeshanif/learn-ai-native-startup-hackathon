@@ -13,3 +13,9 @@ Grade (Claude Code): 3/10. A stranger could not yet prove it wrong: which owners
 "Single-shop bakery owners in Karachi who keep the books themselves record daily sales weekly and lose hours fixing their books."
 
 Changed: named who (my answer to Claude Code's question).
+
+## Version 3
+
+"Single-shop bakery owners in Karachi who keep the books themselves record daily sales weekly and spend about 2 hours once a week fixing their books."
+
+Changed: how often and how badly, from my answer "once a week, about 2 hours". A guess.

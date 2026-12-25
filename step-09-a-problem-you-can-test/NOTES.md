@@ -12,3 +12,9 @@ Asked which assumption I am most afraid to test, I sent:
 
 "I'm most afraid to test C because bakery owners may not want to share their sales records and receipts with an outside service. They may have privacy and trust concerns about sharing their business's financial information. Without access to these records, Ledger Desk won't be able to prepare accurate books."
 
+## Practice questions
+
+Practice: 10 of 10 (1 B, 2 C, 3 A, 4 D, 5 A D, 6 C, 7 B, 8 A, 9 D, 10 B)
+Missed: none
+
+Not my own unaided score: I sent these answers after seeing the same answers suggested by another AI.

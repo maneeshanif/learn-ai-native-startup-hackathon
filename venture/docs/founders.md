@@ -29,7 +29,7 @@ Owning the business does not give me authority over professional accounting judg
 | Person | Time | Terms |
 | --- | --- | --- |
 | Founder | About 20 hours a week, weekdays | |
-| Accountant | 10 hours (per week or in total: to be confirmed) | Free, as the founder reports. Will read the draft rules; has not approved them |
+| Accountant | 10 hours a week, as the founder reports | Free, as the founder reports. Will read the draft rules; has not approved them |
 
 What happens if the time changes: to be decided.
 

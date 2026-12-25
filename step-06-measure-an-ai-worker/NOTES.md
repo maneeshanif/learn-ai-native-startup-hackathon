@@ -18,3 +18,6 @@ Done when: twenty made-up bank lines have right answers set by me and my account
 - Haiku 5.5 cost about $0.0002 per job and Haiku 4.5 about $0.0019, roughly ten times more.
 - A set on which both score 20 of 20 is probably too easy to tell the models apart, or to show where they fail.
 
+## Which model
+
+My choice: "Haiku 5.5 cause its cost is also good". I also said its reasons were graded sound 10 out of 10; Claude Code corrected this: 10 of 20 were sound and 10 weak, none wrong.
